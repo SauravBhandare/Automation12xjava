@@ -1,0 +1,1 @@
+{"uuid":"7cb600d2-d209-4a2b-8f42-2c4dd9c4b2bc","name":"Automation12xjava","children":["35dae0e5-e9e8-4772-aba8-350933e75a28"],"befores":[{"name":"Before_Test","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765794608400,"stop":1765794608992}],"afters":[],"start":1765794608380,"stop":1765794609830}
